@@ -1,0 +1,1 @@
+Welcome to the Quacken wiki! Quacken.net is my first full scale website. If you are looking for my older projects, [many of them can be found here](https://sites.google.com/view/amh11706/home). The purpose of this wiki is to explain and document the code stored in this repository.
